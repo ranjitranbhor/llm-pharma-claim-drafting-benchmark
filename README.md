@@ -1,4 +1,4 @@
-# Free open-weight LLMs as drafters of pharmaceutical patent claims
+# Open-weight LLMs as drafters of pharmaceutical patent claims
 
 Data and code for the benchmark described in:
 
